@@ -5,3 +5,7 @@ install:
 	@echo it means install
 	@echo that all need do
 	@echo why you not know
+
+
+.PHONY: db
+db: ; @cat -- EDITING.md
